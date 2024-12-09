@@ -1,0 +1,30 @@
+.user-profile-container {
+  text-align: center;
+  margin: 50px auto;
+  max-width: 400px;
+  padding: 20px;
+  background-color: #1e1e2f;
+  border-radius: 10px;
+  border: 2px solid #4caf50;
+  color: #fff;
+}
+
+.profile-info-box {
+  margin-top: 20px;
+  text-align: left;
+  background-color: #28293d;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.profile-info-box p {
+  margin: 10px 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h2 {
+  color: #4caf50;
+  font-size: 24px;
+}

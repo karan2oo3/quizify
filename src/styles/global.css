@@ -1,0 +1,36 @@
+/* global.css */
+
+:root {
+  --background: #ffffff;
+  --text-color: #000000;
+  --button-bg: #007bff;
+  --button-text: #ffffff;
+}
+
+[data-theme="dark"] {
+  --background: #181818;
+  --text-color: #ffffff;
+  --button-bg: #444444;
+  --button-text: #ffffff;
+}
+
+/* Apply global styles */
+body {
+  background-color: var(--background);
+  color: var(--text-color);
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}

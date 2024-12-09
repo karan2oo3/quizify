@@ -1,0 +1,56 @@
+.results-container {
+  padding: 20px;
+  text-align: center;
+  background-color: #2a2a3f; /* Background for results section */
+  color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  margin: 20px auto;
+  max-width: 800px; /* Centered container with max width */
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Responsive grid layout */
+  gap: 20px;
+  padding: 20px;
+}
+
+.result-card {
+  background: #3c3f41;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: #fff;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Add hover effects */
+}
+
+.result-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.result-card p {
+  margin: 0 0 10px;
+  font-size: 16px; /* Consistent font size */
+}
+
+.result-card strong {
+  color: #4caf50; /* Highlight important text */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .results-container {
+    padding: 15px;
+  }
+
+  .results-grid {
+    gap: 15px;
+  }
+
+  .result-card {
+    padding: 10px;
+  }
+}
