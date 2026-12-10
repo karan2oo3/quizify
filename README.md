@@ -1,70 +1,45 @@
-# Getting Started with Create React App
+# Quizify (v1)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A quiz app built with React and Firebase in December 2024. Users sign up, take multiple-choice quizzes by category and difficulty, and earn points that rank them on a shared leaderboard.
 
-## Available Scripts
+Live: https://quizify-your-learning.vercel.app/
 
-In the project directory, you can run:
+This is the original version, kept as it was built. A rebuild with a Node.js, PostgreSQL and Redis backend is in progress as Quizify v2.
 
-### `npm start`
+## Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Email and password sign-up and login (Firebase Authentication)
+- Quiz questions from the [Open Trivia Database](https://opentdb.com/) API, filtered by category and difficulty
+- Points and results history saved per user in Firebase Realtime Database
+- Leaderboard ranking all users by points
+- Protected routes for the quiz, results history and profile pages
+- Light and dark theme
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Stack
 
-### `npm test`
+React 18, React Router 7, Firebase (Auth, Realtime Database), Axios, Create React App.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Run locally
 
-### `npm run build`
+1. Create a Firebase project with Authentication (email and password) and Realtime Database enabled.
+2. Copy `.env.example` to `.env.local` and fill in your Firebase web app config.
+3. Install and start:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```powershell
+npm install
+npm start
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+The app runs at http://localhost:3000.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Known limitations
 
-### `npm run eject`
+- The leaderboard loads every user and sorts them in the browser, so it slows down as users grow.
+- Points are written from the client, so a user could edit their own score. Firebase security rules are not part of this repo.
+- No automated tests beyond the Create React App defaults.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+These are the main things Quizify v2 fixes, with server-side scoring and a Redis sorted-set leaderboard.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## License
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+MIT
