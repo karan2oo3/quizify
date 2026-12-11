@@ -4,6 +4,10 @@ A quiz app built with React and Firebase in December 2024. Users sign up, take m
 
 Live: https://quizify-your-learning.vercel.app/
 
+![Quizify v1 home page](docs/home.png)
+
+> **Status (checked 2026-12-11):** the home page still loads, but the Firebase Realtime Database behind it has been deactivated. Registration reads the users list from that database before creating the account, so sign-up never completes, and every quiz page requires login. The code here still runs against your own Firebase project (see Run locally).
+
 This is the original version, kept as it was built. A rebuild with a Node.js, PostgreSQL and Redis backend is in progress as Quizify v2.
 
 ## Features
