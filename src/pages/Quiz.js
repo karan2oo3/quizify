@@ -23,7 +23,6 @@ function Quiz() {
   const [quizStarted, setQuizStarted] = useState(!personalized);
   const [quizEnded, setQuizEnded] = useState(false);
   const [score, setScore] = useState(0);
-  const [loading, setLoading] = useState(false);
 
   const [userData, setUserData] = useState({ points: 0, level: 0, categoriesCompleted: [] });
 
@@ -42,7 +41,6 @@ function Quiz() {
 
   useEffect(() => {
     if (quizStarted) {
-      setLoading(true);
       const fetchQuestions = async () => {
         try {
           const categoryParam = category !== "any" ? `&category=${category}` : "";
@@ -60,8 +58,6 @@ function Quiz() {
         } catch (error) {
           console.error("Error fetching quiz questions:", error);
           setQuestions([]);
-        } finally {
-          setLoading(false);
         }
       };
 
