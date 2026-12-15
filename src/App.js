@@ -30,6 +30,13 @@ function App() {
   return (
     <Router>
       <div className="App">
+        <p className="archive-notice">
+          This is Quizify v1 (2024), now archived. Its database is offline, so
+          sign-up and quizzes no longer work.{" "}
+          <a href="https://github.com/karan2oo3/quizify-v2">
+            See the v2 rebuild on GitHub
+          </a>
+        </p>
         <Header totalPoints={totalPoints} currentLevel={currentLevel} />
         <main>
           <Routes>
