@@ -8,7 +8,7 @@ Site (home page only): https://quizify-your-learning.vercel.app/
 
 > **Status (checked 2026-12-11):** the home page still loads, but the Firebase Realtime Database behind it has been deactivated. Registration reads the users list from that database before creating the account, so sign-up never completes, and every quiz page requires login. The code here still runs against your own Firebase project (see Run locally).
 
-This version is archived: apart from an added archive notice, the code is as it was built. A rebuild with a Node.js, PostgreSQL and Redis backend is in progress as [Quizify v2](https://github.com/karan2oo3/quizify-v2).
+This version is archived: apart from an added archive notice, the code is as it was built. It has been rebuilt with a Node.js, PostgreSQL and Redis backend as [Quizify v2](https://github.com/karan2oo3/quizify-v2), live at https://quizify-v2.vercel.app.
 
 ## Features
 

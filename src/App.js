@@ -33,9 +33,8 @@ function App() {
         <p className="archive-notice">
           This is Quizify v1 (2024), now archived. Its database is offline, so
           sign-up and quizzes no longer work.{" "}
-          <a href="https://github.com/karan2oo3/quizify-v2">
-            See the v2 rebuild on GitHub
-          </a>
+          <a href="https://quizify-v2.vercel.app">Play Quizify v2</a> or{" "}
+          <a href="https://github.com/karan2oo3/quizify-v2">see its code</a>.
         </p>
         <Header totalPoints={totalPoints} currentLevel={currentLevel} />
         <main>
